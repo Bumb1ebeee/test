@@ -205,7 +205,7 @@ if ($_POST['action'] ?? null) {
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <title>CRM - Сделки и Контакты</title>
+  <title>Сделки и Контакты</title>
   <style>
       body {
           font-family: Arial, sans-serif;
